@@ -1,0 +1,6 @@
+{
+  "name": "Raval | روال",
+  "description": "Serverless offline-first bilingual task manager, smart prioritization, and Pomodoro focus workspace powered by IndexedDB.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
